@@ -1,3 +1,3 @@
-![](https://images.fineartamerica.com/images/artworkimages/mediumlarge/2/euclid-english-school.jpg)
+![](https://user-images.githubusercontent.com/47604392/193413026-c074e929-aaa7-4aee-a3ef-b872bbe0fc6b.jpg)
 
 Eukleides, better known as Euclid, was a Greek mathematician best known for his contributions to geometry known as [Euclidean Constructions](https://github.com/Justin-Centilli/GroupWikiProject2/wiki/Euclidean-constructions). Not much is known about Euclid's life except that he was born around the year 300BC in Alexandria, Egypt, and that he worked teaching and discovering new things in math, in Egypt around 323 to 285 BC.
