@@ -5,3 +5,5 @@ Welcome to the GroupWikiProject2 wiki!
 
 [Euclidean Constructions](https://github.com/Justin-Centilli/GroupWikiProject2/wiki/Euclidean-constructions)
 
+[Geometric Solitaire](https://github.com/Justin-Centilli/GroupWikiProject2/wiki/Geometric-Solitaire)
+
