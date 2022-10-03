@@ -7,3 +7,4 @@ Welcome to the GroupWikiProject2 wiki!
 
 [Geometric Solitaire](https://github.com/Justin-Centilli/GroupWikiProject2/wiki/Geometric-Solitaire)
 
+Ever wanted to look at the Euclidean constructs through a different lens to have a better understanding of what they are? Well, one way to do this is through a game of geometric solitaire, which will better help people understand how and why the Euclidean constructs work the way they do through a series of patterns!
