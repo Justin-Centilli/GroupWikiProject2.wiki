@@ -2,4 +2,6 @@
 
 Eukleides, better known as Euclid, is the mathematician to claim the title of the Father of Geometry. Not much is known about Euclid's life except that he was Greek and that lived in Egypt during the reign of Ptolemy I Soter(305BC - 283BC). Euclid was born around the year 300BC in Alexandria, Egypt. He did his work teaching about and discovering new things in math, at a school in Egypt around 323 to 285 BC.
 
-He was a Greek mathematician best known for his contributions to geometry known as Elements and [Euclidean Constructions](https://github.com/Justin-Centilli/GroupWikiProject2/wiki/Euclidean-constructions). 
+The Greek mathematician received his title, the Father of Geometry, for his contributions to what is now known as geometry, The Elements and [Euclidean Constructions](https://github.com/Justin-Centilli/GroupWikiProject2/wiki/Euclidean-constructions). The Elements was a book that He published that was a compilation of the works of several mathematicians who came before him and how he worked them together to create the building blocks of geometry as we know it today
+
+It was also known that Euclid was a religious man. In his book, The Elements Euclid says that "The laws of nature are but the mathematical thoughts of God." and then continued to explain how the mathematical complexity of the universe proved the existence of a creator; however, he was not sure who or what the creator being was.
