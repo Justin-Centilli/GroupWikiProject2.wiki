@@ -1,4 +1,4 @@
 ![](https://user-images.githubusercontent.com/47604392/193413026-c074e929-aaa7-4aee-a3ef-b872bbe0fc6b.jpg)
 Welcome to the GroupWikiProject2 wiki!
 
-[https://github.com/Justin-Centilli/GroupWikiProject2/wiki/Euclid](Euclid)
+![https://github.com/Justin-Centilli/GroupWikiProject2/wiki/Euclid](Euclid)
