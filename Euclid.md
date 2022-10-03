@@ -1,1 +1,1 @@
-Eukleides, better known as Euclid, was a Greek mathematician known for his contributions to geometry known as [Euclidean Constructions](https://github.com/Justin-Centilli/GroupWikiProject2/wiki/Euclidean-constructions)
+Eukleides, better known as Euclid, was a Greek mathematician best known for his contributions to geometry known as [Euclidean Constructions](https://github.com/Justin-Centilli/GroupWikiProject2/wiki/Euclidean-constructions). Not much is known about Euclid's childhood except that he was born around the year 300BC in Alexandria, Egypt. 
