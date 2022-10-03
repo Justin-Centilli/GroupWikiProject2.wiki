@@ -1,1 +1,3 @@
+Leendert van der Waerden, Bartel. “Euclid.” Encyclopædia Britannica, Encyclopædia Britannica, Inc., 22 Aug. 2022, https://www.britannica.com/biography/Euclid-Greek-mathematician. 
+
 Porubsky, S. (2006, August 21). Euclidean Constructions. Euclideanconstructions. Retrieved October 1, 2022, from http://www.cs.cas.cz/portal/AlgoMath/Geometry/PlaneGeometry/GeometricConstructions/EuclideanConstructions.htm 
